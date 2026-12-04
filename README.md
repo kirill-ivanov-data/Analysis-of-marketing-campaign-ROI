@@ -24,7 +24,7 @@
 
 **Готова таблиця:** [marketing-campaign-ROI.csv](test_task_csv.csv)
 
-**Посилання на дашборд:** [tableau.com](https://public.tableau.com/views/test_dashboard_17877627331770/sheet3?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Посилання на дашборд:** [tableau.com](https://public.tableau.com:9443/views/_17963638815620/sheet3?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 ### Висновки та рекомендації
